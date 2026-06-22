@@ -1,0 +1,88 @@
+.auth-section {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    position: relative;
+    z-index: 1;
+}
+
+.auth-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 400px;
+}
+
+.auth-card h1 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 2rem;
+    color: var(--gold);
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.auth-subtitle {
+    color: var(--muted);
+    text-align: center;
+    margin-top: 0.3rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.auth-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.auth-card label {
+    color: var(--text);
+    font-size: 0.85rem;
+    margin-top: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.auth-card input {
+    background: var(--card2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    color: #fff;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1rem;
+}
+
+.auth-card input:focus {
+    outline: none;
+    border-color: var(--gold);
+}
+
+.auth-card button {
+    margin-top: 1.5rem;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+.auth-error {
+    color: var(--danger);
+    font-size: 0.85rem;
+    margin-top: 0.6rem;
+}
+
+.auth-switch {
+    text-align: center;
+    margin-top: 1.5rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.auth-switch a {
+    color: var(--gold);
+    text-decoration: none;
+}

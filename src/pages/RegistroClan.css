@@ -1,0 +1,106 @@
+.registro-clan-section {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 2rem;
+    position: relative;
+    z-index: 1;
+}
+
+.registro-clan-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 550px;
+}
+
+.registro-clan-card h1 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 2rem;
+    color: var(--gold);
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.registro-clan-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.registro-clan-card label {
+    color: var(--text);
+    font-size: 0.85rem;
+    margin-top: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.registro-clan-card input[type="text"] {
+    background: var(--card2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    color: #fff;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1rem;
+}
+
+.registro-clan-card input[type="text"]:focus {
+    outline: none;
+    border-color: var(--gold);
+}
+
+.registro-clan-card input[type="file"] {
+    color: var(--text);
+    margin-top: 0.3rem;
+}
+
+.registro-clan-card button {
+    margin-top: 1.5rem;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+.registro-exito {
+    color: var(--success);
+    font-size: 0.9rem;
+    margin-top: 0.6rem;
+}
+
+.telefono-grupo {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.telefono-grupo select {
+    background: var(--card2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.7rem 0.5rem;
+    color: #fff;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.9rem;
+    max-width: 130px;
+}
+
+.telefono-grupo input {
+    flex: 1;
+    background: var(--card2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    color: #fff;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1rem;
+}
+
+.telefono-grupo input:focus,
+.telefono-grupo select:focus {
+    outline: none;
+    border-color: var(--gold);
+}

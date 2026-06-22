@@ -1,0 +1,48 @@
+.clan-detalle-container { max-width: 900px; margin: 0 auto; padding: 3rem 2rem 5rem; position: relative; z-index: 1; }
+.clan-detalle-cargando, .clan-detalle-error { text-align: center; padding: 4rem 2rem; color: var(--muted); }
+.clan-detalle-error h2 { color: var(--gold); font-family: 'Bebas Neue', cursive; margin-bottom: 1rem; }
+
+.clan-detalle-breadcrumb { font-size: 0.85rem; color: var(--muted); margin-bottom: 1.5rem; }
+.clan-detalle-breadcrumb a { color: var(--accent); text-decoration: none; }
+.clan-detalle-breadcrumb a:hover { color: var(--gold); }
+
+.clan-detalle-header {
+    display: flex; align-items: center; gap: 2rem;
+    background: linear-gradient(135deg, rgba(255,215,0,0.08), rgba(255,165,0,0.03));
+    border: 2px solid var(--gold);
+    border-radius: 16px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+.clan-detalle-logo { width: 130px; height: 130px; border-radius: 16px; object-fit: cover; border: 3px solid var(--gold); box-shadow: 0 5px 20px rgba(255,215,0,0.3); flex-shrink: 0; }
+.clan-detalle-logo-placeholder { display: flex; align-items: center; justify-content: center; font-family: 'Bebas Neue', cursive; font-size: 2.5rem; color: var(--gold); background: #1a1a00; }
+
+.clan-detalle-info h1 { font-family: 'Bebas Neue', cursive; font-size: clamp(1.8rem, 5vw, 2.6rem); color: var(--gold); letter-spacing: 2px; margin-bottom: 0.3rem; }
+.clan-detalle-tag { color: var(--accent); font-size: 1.1rem; font-weight: 700; margin-bottom: 0.2rem; }
+.clan-detalle-id { color: var(--muted); font-size: 0.9rem; }
+
+.clan-detalle-seccion { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.6rem; margin-bottom: 1.5rem; }
+.clan-detalle-seccion-titulo { font-family: 'Bebas Neue', cursive; font-size: 1.3rem; letter-spacing: 2px; color: var(--gold); margin-bottom: 1.2rem; }
+
+.trofeos-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.trofeo-item { background: rgba(255,215,0,0.05); border: 1px solid var(--border); border-radius: 12px; padding: 1.2rem; text-align: center; transition: all 0.25s; }
+.trofeo-item:hover { border-color: var(--gold); transform: translateY(-3px); }
+.trofeo-icon { font-size: 2rem; margin-bottom: 0.4rem; }
+.trofeo-label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
+.trofeo-count { font-size: 1.7rem; font-weight: 900; color: var(--gold); font-family: 'Orbitron', sans-serif; margin-top: 0.3rem; }
+
+.podio-salas-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+.podio-sala-card { background: rgba(255,215,0,0.04); border: 1px solid var(--border); border-radius: 12px; padding: 1.2rem; transition: all 0.25s; }
+.podio-sala-card:hover { border-color: var(--gold); transform: translateY(-3px); }
+.podio-sala-nombre { font-family: 'Bebas Neue', cursive; font-size: 1.05rem; letter-spacing: 1px; color: var(--text); margin-bottom: 0.8rem; }
+.podio-sala-medallas { display: flex; justify-content: space-around; }
+.podio-medalla { display: flex; flex-direction: column; align-items: center; gap: 0.3rem; font-size: 1.4rem; }
+.podio-medalla span { font-family: 'Orbitron', sans-serif; font-size: 1rem; font-weight: 700; color: var(--gold); }
+
+.btn-regresar { display: inline-block; color: var(--accent); text-decoration: none; font-size: 0.9rem; margin-top: 0.5rem; transition: color 0.2s; }
+.btn-regresar:hover { color: var(--gold); }
+
+@media (max-width: 600px) {
+    .clan-detalle-header { flex-direction: column; text-align: center; }
+}

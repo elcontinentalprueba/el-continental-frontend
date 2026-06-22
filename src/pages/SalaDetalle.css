@@ -1,0 +1,112 @@
+.sala-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    max-width: 1100px;
+    margin: 3rem auto 0;
+    padding: 2rem 2rem;
+    flex-wrap: wrap;
+}
+.sala-hero-img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    border-radius: 20px;
+    border: 2px solid var(--border);
+    background: rgba(255,215,0,0.05);
+    flex-shrink: 0;
+}
+.sala-hero-content { flex: 1; min-width: 220px; }
+.sala-hero-back a {
+    font-size: 0.8rem;
+    color: var(--accent);
+    text-decoration: none;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.2s;
+}
+.sala-hero-back a:hover { color: var(--gold); }
+.sala-hero-title {
+    font-family: 'Bebas Neue', cursive;
+    font-size: clamp(2.5rem, 7vw, 4.5rem);
+    letter-spacing: 4px;
+    color: var(--gold);
+    margin: 0.3rem 0 0.6rem;
+    line-height: 1;
+}
+.sala-hero-desc {
+    color: rgba(255,255,255,0.7);
+    font-size: 0.95rem;
+    line-height: 1.65;
+    max-width: 600px;
+    margin-bottom: 1rem;
+}
+.sala-hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 1rem;
+    background: rgba(255,215,0,0.1);
+    border: 1px solid rgba(255,215,0,0.3);
+    border-radius: 30px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 1.5px;
+    color: var(--gold);
+}
+
+.sala-features { max-width: 1100px; margin: 3rem auto; padding: 0 2rem; }
+
+.sala-semanal-section { max-width: 700px; margin: 0 auto 3rem; padding: 0 2rem; }
+.sp-list { display: flex; flex-direction: column; gap: 0.45rem; }
+.sp-row { display: flex; align-items: center; gap: 1rem; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 0.65rem 1rem; transition: background 0.2s; }
+.sp-row:hover { background: rgba(255,255,255,0.07); }
+.sp-top1 { border-color: rgba(255,215,0,0.45); background: rgba(255,215,0,0.07); }
+.sp-top2 { border-color: rgba(192,192,192,0.3); background: rgba(192,192,192,0.04); }
+.sp-top3 { border-color: rgba(205,127,50,0.3); }
+.sp-pos  { font-size: 1.1rem; min-width: 2.2rem; text-align: center; }
+.sp-name { flex: 1; font-weight: 600; font-size: 0.93rem; color: #fff; }
+.sp-pts  { font-size: 0.95rem; font-weight: 700; color: var(--gold); white-space: nowrap; }
+.sp-pts em { font-size: 0.68rem; opacity: 0.65; font-style: normal; }
+.sp-empty { text-align: center; color: var(--muted); padding: 2rem; }
+
+.sala-section-title {
+    font-family: 'Bebas Neue', cursive;
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    letter-spacing: 4px;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+.feature-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.4rem 1.4rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+.feature-box:hover { border-color: rgba(255,215,0,0.35); box-shadow: 0 8px 30px rgba(255,215,0,0.08); }
+.feature-box-danger { border-color: rgba(255,77,77,0.3); background: rgba(255,50,50,0.04); }
+.feature-box-danger:hover { border-color: rgba(255,77,77,0.6); box-shadow: 0 8px 30px rgba(255,50,50,0.1); }
+.feature-box h3 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    color: var(--gold);
+    margin: 0 0 0.9rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border);
+}
+.feature-box-danger h3 { color: #ff6b6b; }
+.feature-box ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+.feature-box ul li { font-size: 0.88rem; color: rgba(255,255,255,0.75); padding-left: 0.2rem; line-height: 1.4; }
+
+@media (max-width: 600px) {
+    .sala-hero-img { width: 90px; height: 90px; }
+}

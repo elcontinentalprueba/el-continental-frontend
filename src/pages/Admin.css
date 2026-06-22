@@ -1,0 +1,138 @@
+.admin-section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 3rem 2rem 5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.admin-header { text-align: center; margin-bottom: 2rem; }
+.admin-header h1 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 2.5rem;
+    color: var(--gold);
+    letter-spacing: 3px;
+}
+.admin-header p { color: var(--muted); margin-top: 0.3rem; }
+
+.admin-mensaje {
+    background: rgba(76,175,80,0.1);
+    border: 1px solid rgba(76,175,80,0.3);
+    color: var(--accent);
+    padding: 0.8rem 1.2rem;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.admin-cargando { text-align: center; color: var(--muted); padding: 2rem; }
+
+.admin-tabla { display: flex; flex-direction: column; gap: 0.7rem; }
+
+.admin-clan-bloque {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.admin-fila-clan {
+    display: grid;
+    grid-template-columns: 2fr 1fr auto;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.9rem 1.2rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.admin-fila-clan:hover { background: rgba(255,215,0,0.04); }
+
+.admin-col-clan { display: flex; flex-direction: column; gap: 0.15rem; }
+.admin-clan-nombre { font-family: 'Bebas Neue', cursive; font-size: 1.1rem; color: #fff; letter-spacing: 1px; }
+.admin-clan-tag { font-size: 0.75rem; color: var(--accent); }
+
+.admin-col-total { font-family: 'Orbitron', sans-serif; font-size: 0.85rem; color: var(--text); text-align: center; }
+.admin-col-toggle { color: var(--gold); font-size: 0.9rem; text-align: right; }
+
+.admin-salas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;
+    padding: 0 1.2rem 1.2rem;
+    border-top: 1px solid var(--border);
+    padding-top: 1.2rem;
+}
+
+.admin-sala-card {
+    background: var(--card2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+.admin-sala-nombre { font-family: 'Bebas Neue', cursive; font-size: 1rem; letter-spacing: 1px; color: var(--gold); }
+
+.admin-sala-campos { display: flex; gap: 0.5rem; }
+.admin-sala-campos label { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 0.3rem; font-size: 1.1rem; }
+.admin-sala-campos input {
+    width: 100%;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.4rem;
+    color: #fff;
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.85rem;
+}
+.admin-sala-campos input:focus { outline: none; border-color: var(--gold); }
+
+.admin-btn-guardar {
+    background: linear-gradient(135deg, var(--gold), var(--gold2));
+    color: #000;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 0.82rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.admin-btn-guardar:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(255,215,0,0.3); }
+.admin-btn-guardar:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+@media (max-width: 600px) {
+    .admin-fila-clan { grid-template-columns: 1fr; text-align: left; }
+    .admin-col-total, .admin-col-toggle { text-align: left; }
+}
+
+.admin-fila-clan { display: grid; grid-template-columns: 2fr 1fr auto; align-items: center; gap: 1rem; padding: 0.9rem 1.2rem; }
+.admin-col-acciones { display: flex; align-items: center; gap: 0.6rem; }
+
+.admin-btn-borrar {
+    background: transparent;
+    border: 1px solid rgba(255,80,80,0.3);
+    color: rgba(255,80,80,0.7);
+    border-radius: 8px;
+    padding: 0.3rem 0.6rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.admin-btn-borrar:hover { background: rgba(255,50,50,0.1); border-color: #ff4d4d; color: #ff4d4d; }
+
+.admin-confirmar-borrar { display: flex; align-items: center; gap: 0.4rem; font-size: 0.78rem; color: #ff6b6b; }
+.admin-btn-borrar-si {
+    background: #c0392b; color: #fff; border: none;
+    padding: 0.25rem 0.6rem; border-radius: 6px; font-size: 0.78rem; font-weight: 700; cursor: pointer;
+}
+.admin-btn-borrar-si:disabled { opacity: 0.6; cursor: not-allowed; }
+.admin-btn-borrar-no {
+    background: transparent; color: var(--muted); border: 1px solid var(--border);
+    padding: 0.25rem 0.6rem; border-radius: 6px; font-size: 0.78rem; cursor: pointer;
+}
+.admin-btn-borrar-no:hover { color: #fff; }
